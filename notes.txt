@@ -1,2 +1,3 @@
 Notes for the Git service practice.
 Confirm that master was published.
+Check the new branch and its commit history.
